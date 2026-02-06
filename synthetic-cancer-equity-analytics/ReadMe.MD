@@ -12,9 +12,9 @@ The dashboard logic, benchmarking formulas, and visualization hierarchy are desi
 
 ---
 
-[Your screenshot/embedded dashboard]
+![A National Snapshot of Preventable Deaths by Race and State (2017–2020)](./imgs/equity.png)
 
 ## Technical Stack
-- Python | Pandas | Plotly/Dash
-- Synthetic data generation: [e.g., `Faker`, custom distributions]
+- Python | Pandas | Power Bi, DAX, POWER QUERY
+- Synthetic data generation: [using python]
 - Equity-centered design principles applied throughout
